@@ -7,6 +7,20 @@ fixture_key,date,series,match_no,team_a,team_b,home,p_team_a,model,predicted_at,
 2026-10-29_england_sri-lanka,2026-10-29,Pakistan ODI Tri-Series 2026-27,6,England,Sri Lanka,,0.4462917076038247,elo-k25-h80,2026-10-26T05:05:27.276210+00:00,normal,England,1.0,0.3065928730682884,2026-11-04T06:48:02.087112+00:00
 2026-11-04_india_new-zealand,2026-11-04,India tour of New Zealand 2026-27,1,New Zealand,India,New Zealand,0.6040145895723767,elo-k25-h80,2026-10-07T12:19:28.562987+00:00,dls,India,0.0,0.36483362441628675,2026-11-26T08:42:06.027983+00:00
 2026-11-07_india_new-zealand,2026-11-07,India tour of New Zealand 2026-27,2,New Zealand,India,New Zealand,0.6040145895723767,elo-k25-h80,2026-10-07T12:19:28.562987+00:00,dls,India,0.0,0.36483362441628675,2026-11-26T08:42:06.027983+00:00
-2026-11-10_india_new-zealand,2026-11-10,India tour of New Zealand 2026-27,3,New Zealand,India,New Zealand,0.6040145895723767,elo-k25-h80,2026-10-07T12:19:28.562987+00:00,,,,,
+2026-11-10_india_new-zealand,2026-11-10,India tour of New Zealand 2026-27,3,New Zealand,India,New Zealand,0.6040145895723767,elo-k25-h80,2026-10-07T12:19:28.562987+00:00,no_result,,,,2026-12-01T16:22:26.040815+00:00
 2026-11-13_india_new-zealand,2026-11-13,India tour of New Zealand 2026-27,4,New Zealand,India,New Zealand,0.6040145895723767,elo-k25-h80,2026-10-07T12:19:28.562987+00:00,normal,New Zealand,1.0,0.15680444527153323,2026-11-26T08:42:06.027983+00:00
 2026-11-15_india_new-zealand,2026-11-15,India tour of New Zealand 2026-27,5,New Zealand,India,New Zealand,0.6040145895723767,elo-k25-h80,2026-10-07T12:19:28.562987+00:00,normal,India,0.0,0.36483362441628675,2026-11-26T08:42:06.027983+00:00
+2026-12-04_bangladesh_south-africa,2026-12-04,Bangladesh tour of South Africa 2026-27,2,South Africa,Bangladesh,South Africa,0.7675612470299791,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2026-12-07_bangladesh_south-africa,2026-12-07,Bangladesh tour of South Africa 2026-27,3,South Africa,Bangladesh,South Africa,0.7675612470299791,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2026-12-13_india_sri-lanka,2026-12-13,Sri Lanka tour of India 2026-27,1,India,Sri Lanka,India,0.7923918903699444,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2026-12-16_india_sri-lanka,2026-12-16,Sri Lanka tour of India 2026-27,2,India,Sri Lanka,India,0.7923918903699444,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2026-12-19_india_sri-lanka,2026-12-19,Sri Lanka tour of India 2026-27,3,India,Sri Lanka,India,0.7923918903699444,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2027-01-03_india_zimbabwe,2027-01-03,Zimbabwe tour of India 2026-27,1,India,Zimbabwe,India,0.9214987188239465,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2027-01-06_india_zimbabwe,2027-01-06,Zimbabwe tour of India 2026-27,2,India,Zimbabwe,India,0.9214987188239465,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2027-01-09_india_zimbabwe,2027-01-09,Zimbabwe tour of India 2026-27,3,India,Zimbabwe,India,0.9214987188239465,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2027-01-10_england_south-africa,2027-01-10,England tour of South Africa 2026-27,1,South Africa,England,South Africa,0.6675644770721538,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2027-01-13_england_south-africa,2027-01-13,England tour of South Africa 2026-27,2,South Africa,England,South Africa,0.6675644770721538,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2027-01-15_england_south-africa,2027-01-15,England tour of South Africa 2026-27,3,South Africa,England,South Africa,0.6675644770721538,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2027-01-16_new-zealand_sri-lanka,2027-01-16,Sri Lanka tour of New Zealand 2026-27,1,New Zealand,Sri Lanka,New Zealand,0.7197570378175225,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2027-01-19_new-zealand_sri-lanka,2027-01-19,Sri Lanka tour of New Zealand 2026-27,2,New Zealand,Sri Lanka,New Zealand,0.7197570378175225,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,
+2027-01-22_new-zealand_sri-lanka,2027-01-22,Sri Lanka tour of New Zealand 2026-27,3,New Zealand,Sri Lanka,New Zealand,0.7197570378175225,elo-k25-h80,2026-12-01T16:22:26.040815+00:00,,,,,

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-26T08:42:06.311280+00:00",
+  "generated_at": "2026-12-01T16:22:26.548395+00:00",
   "ratings_through": "2026-11-22",
-  "matches_rated": 977,
+  "matches_rated": 978,
   "elo": {
     "home_advantage": 80.0,
     "scale": 400.0
@@ -10,13 +10,13 @@
     {
       "name": "India",
       "rating": 1678.4,
-      "matches": 36,
+      "matches": 37,
       "full_member": true
     },
     {
       "name": "New Zealand",
       "rating": 1609.5,
-      "matches": 41,
+      "matches": 42,
       "full_member": true
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "name": "Australia",
-      "rating": 1573.0,
+      "rating": 1570.3,
       "matches": 37,
       "full_member": true
     },
@@ -45,7 +45,7 @@
     },
     {
       "name": "England",
-      "rating": 1535.3,
+      "rating": 1537.9,
       "matches": 42,
       "full_member": true
     },
@@ -139,6 +139,10 @@
     },
     {
       "city": "Canberra",
+      "country": "Australia"
+    },
+    {
+      "city": "Hobart",
       "country": "Australia"
     },
     {
