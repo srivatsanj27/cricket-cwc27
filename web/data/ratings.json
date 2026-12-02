@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T16:22:26.548395+00:00",
-  "ratings_through": "2026-11-22",
-  "matches_rated": 978,
+  "generated_at": "2026-12-02T21:49:43.187783+00:00",
+  "ratings_through": "2026-12-01",
+  "matches_rated": 979,
   "elo": {
     "home_advantage": 80.0,
     "scale": 400.0
@@ -21,8 +21,8 @@
     },
     {
       "name": "South Africa",
-      "rating": 1579.0,
-      "matches": 35,
+      "rating": 1587.1,
+      "matches": 36,
       "full_member": true
     },
     {
@@ -57,8 +57,8 @@
     },
     {
       "name": "Bangladesh",
-      "rating": 1451.5,
-      "matches": 36,
+      "rating": 1443.4,
+      "matches": 37,
       "full_member": true
     },
     {
