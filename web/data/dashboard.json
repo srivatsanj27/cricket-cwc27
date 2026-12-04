@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:49:45.987701+00:00",
+  "generated_at": "2026-12-04T01:18:39.551704+00:00",
   "ratings_through": "2026-12-01",
   "timeline": {
     "since": "2023-11-20",
@@ -2991,7 +2991,7 @@
       "team_b": "Bangladesh",
       "home": "South Africa",
       "p_team_a": 0.7838,
-      "locked": false
+      "locked": true
     },
     {
       "date": "2026-12-07",
