@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T21:49:43.187783+00:00",
-  "ratings_through": "2026-12-01",
-  "matches_rated": 979,
+  "generated_at": "2026-12-05T08:11:46.575661+00:00",
+  "ratings_through": "2026-12-04",
+  "matches_rated": 982,
   "elo": {
     "home_advantage": 80.0,
     "scale": 400.0
@@ -21,8 +21,8 @@
     },
     {
       "name": "South Africa",
-      "rating": 1587.1,
-      "matches": 36,
+      "rating": 1592.5,
+      "matches": 37,
       "full_member": true
     },
     {
@@ -56,15 +56,15 @@
       "full_member": true
     },
     {
-      "name": "Bangladesh",
-      "rating": 1443.4,
-      "matches": 37,
-      "full_member": true
-    },
-    {
       "name": "West Indies",
       "rating": 1440.7,
       "matches": 39,
+      "full_member": true
+    },
+    {
+      "name": "Bangladesh",
+      "rating": 1438.0,
+      "matches": 38,
       "full_member": true
     },
     {
@@ -98,15 +98,27 @@
       "full_member": true
     },
     {
-      "name": "Nepal",
-      "rating": 1324.8,
-      "matches": 40,
+      "name": "Namibia",
+      "rating": 1318.6,
+      "matches": 44,
       "full_member": false
     },
     {
-      "name": "Namibia",
-      "rating": 1306.3,
-      "matches": 43,
+      "name": "Italy",
+      "rating": 1316.2,
+      "matches": 1,
+      "full_member": false
+    },
+    {
+      "name": "Nepal",
+      "rating": 1308.6,
+      "matches": 41,
+      "full_member": false
+    },
+    {
+      "name": "Uganda",
+      "rating": 1287.7,
+      "matches": 1,
       "full_member": false
     },
     {
