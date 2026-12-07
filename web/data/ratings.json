@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T08:11:46.575661+00:00",
-  "ratings_through": "2026-12-04",
-  "matches_rated": 982,
+  "generated_at": "2026-12-07T08:43:59.522333+00:00",
+  "ratings_through": "2026-12-06",
+  "matches_rated": 986,
   "elo": {
     "home_advantage": 80.0,
     "scale": 400.0
@@ -86,6 +86,12 @@
       "full_member": false
     },
     {
+      "name": "Namibia",
+      "rating": 1331.0,
+      "matches": 45,
+      "full_member": false
+    },
+    {
       "name": "Zimbabwe",
       "rating": 1330.5,
       "matches": 24,
@@ -98,39 +104,45 @@
       "full_member": true
     },
     {
-      "name": "Namibia",
-      "rating": 1318.6,
-      "matches": 44,
+      "name": "Nepal",
+      "rating": 1317.6,
+      "matches": 42,
       "full_member": false
     },
     {
-      "name": "Italy",
-      "rating": 1316.2,
+      "name": "Kuwait",
+      "rating": 1309.6,
       "matches": 1,
       "full_member": false
     },
     {
-      "name": "Nepal",
-      "rating": 1308.6,
-      "matches": 41,
+      "name": "Italy",
+      "rating": 1303.7,
+      "matches": 2,
       "full_member": false
     },
     {
       "name": "Uganda",
-      "rating": 1287.7,
+      "rating": 1278.8,
+      "matches": 2,
+      "full_member": false
+    },
+    {
+      "name": "Jersey",
+      "rating": 1259.2,
       "matches": 1,
       "full_member": false
     },
     {
       "name": "United Arab Emirates",
-      "rating": 1218.8,
-      "matches": 37,
+      "rating": 1233.2,
+      "matches": 38,
       "full_member": false
     },
     {
       "name": "Canada",
-      "rating": 1216.8,
-      "matches": 35,
+      "rating": 1207.2,
+      "matches": 36,
       "full_member": false
     },
     {
