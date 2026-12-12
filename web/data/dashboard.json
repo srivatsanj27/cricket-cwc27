@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:31:20.955487+00:00",
+  "generated_at": "2026-12-12T14:58:14.035230+00:00",
   "ratings_through": "2026-12-10",
   "timeline": {
     "since": "2023-11-20",
@@ -3055,7 +3055,7 @@
       "team_b": "Sri Lanka",
       "home": "India",
       "p_team_a": 0.7924,
-      "locked": false
+      "locked": true
     },
     {
       "date": "2026-12-16",
