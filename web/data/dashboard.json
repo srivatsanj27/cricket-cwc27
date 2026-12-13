@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T14:58:14.035230+00:00",
-  "ratings_through": "2026-12-10",
+  "generated_at": "2026-12-13T13:41:53.662032+00:00",
+  "ratings_through": "2026-12-12",
   "timeline": {
     "since": "2023-11-20",
     "teams": {
@@ -590,6 +590,10 @@
         [
           "2026-12-09",
           1211.1
+        ],
+        [
+          "2026-12-12",
+          1228.1
         ]
       ],
       "England": [
@@ -1206,6 +1210,10 @@
         [
           "2026-12-10",
           1342.2
+        ],
+        [
+          "2026-12-12",
+          1325.2
         ]
       ],
       "Nepal": [
@@ -1384,6 +1392,10 @@
         [
           "2026-12-10",
           1324.2
+        ],
+        [
+          "2026-12-12",
+          1331.8
         ]
       ],
       "Netherlands": [
@@ -3330,167 +3342,167 @@
     ]
   },
   "worldcup": {
-    "rating_sd": 93.7,
-    "days_ahead": 296,
+    "rating_sd": 93.5,
+    "days_ahead": 294,
     "start": "2027-10-02",
     "teams": [
       {
         "name": "South Africa",
         "group_stage": 1.0,
-        "super7": 0.8622,
-        "semi_final": 0.6742,
-        "final": 0.4072,
-        "champion": 0.2348
+        "super7": 0.8637,
+        "semi_final": 0.6769,
+        "final": 0.4115,
+        "champion": 0.2374
       },
       {
         "name": "India",
         "group_stage": 1.0,
-        "super7": 0.8434,
-        "semi_final": 0.6578,
-        "final": 0.3975,
-        "champion": 0.2327
+        "super7": 0.8443,
+        "semi_final": 0.6571,
+        "final": 0.3982,
+        "champion": 0.2338
       },
       {
         "name": "New Zealand",
         "group_stage": 1.0,
-        "super7": 0.7509,
-        "semi_final": 0.4917,
-        "final": 0.2511,
-        "champion": 0.1263
+        "super7": 0.7518,
+        "semi_final": 0.4925,
+        "final": 0.2506,
+        "champion": 0.1272
       },
       {
         "name": "Pakistan",
         "group_stage": 1.0,
-        "super7": 0.668,
-        "semi_final": 0.399,
-        "final": 0.1863,
-        "champion": 0.0873
+        "super7": 0.6694,
+        "semi_final": 0.401,
+        "final": 0.1886,
+        "champion": 0.0882
       },
       {
         "name": "Australia",
         "group_stage": 1.0,
-        "super7": 0.6666,
-        "semi_final": 0.3891,
-        "final": 0.1854,
-        "champion": 0.0859
+        "super7": 0.6667,
+        "semi_final": 0.3884,
+        "final": 0.1864,
+        "champion": 0.0851
       },
       {
         "name": "Afghanistan",
         "group_stage": 1.0,
-        "super7": 0.6322,
-        "semi_final": 0.3582,
-        "final": 0.1621,
-        "champion": 0.0719
+        "super7": 0.633,
+        "semi_final": 0.3596,
+        "final": 0.1617,
+        "champion": 0.0711
       },
       {
         "name": "England",
         "group_stage": 1.0,
-        "super7": 0.5991,
-        "semi_final": 0.3045,
-        "final": 0.1334,
-        "champion": 0.0581
+        "super7": 0.6005,
+        "semi_final": 0.3046,
+        "final": 0.1329,
+        "champion": 0.0576
       },
       {
         "name": "Sri Lanka",
         "group_stage": 1.0,
-        "super7": 0.5775,
-        "semi_final": 0.2747,
-        "final": 0.1201,
-        "champion": 0.0499
+        "super7": 0.5786,
+        "semi_final": 0.2771,
+        "final": 0.1181,
+        "champion": 0.0491
       },
       {
         "name": "Bangladesh",
         "group_stage": 1.0,
-        "super7": 0.358,
-        "semi_final": 0.1138,
-        "final": 0.0392,
-        "champion": 0.0135
+        "super7": 0.361,
+        "semi_final": 0.1149,
+        "final": 0.0395,
+        "champion": 0.0127
       },
       {
         "name": "West Indies",
-        "group_stage": 0.4399,
-        "super7": 0.1961,
-        "semi_final": 0.0788,
-        "final": 0.0309,
-        "champion": 0.0113
+        "group_stage": 0.4418,
+        "super7": 0.197,
+        "semi_final": 0.0779,
+        "final": 0.03,
+        "champion": 0.0101
       },
       {
         "name": "Zimbabwe",
         "group_stage": 1.0,
-        "super7": 0.2877,
+        "super7": 0.2881,
         "semi_final": 0.0835,
-        "final": 0.0257,
-        "champion": 0.0083
-      },
-      {
-        "name": "Namibia",
-        "group_stage": 0.2486,
-        "super7": 0.1172,
-        "semi_final": 0.0455,
-        "final": 0.0183,
-        "champion": 0.0071
+        "final": 0.0253,
+        "champion": 0.0084
       },
       {
         "name": "Scotland",
-        "group_stage": 0.3612,
-        "super7": 0.145,
-        "semi_final": 0.0506,
+        "group_stage": 0.3625,
+        "super7": 0.1458,
+        "semi_final": 0.0499,
         "final": 0.0195,
-        "champion": 0.0066
+        "champion": 0.0068
+      },
+      {
+        "name": "Namibia",
+        "group_stage": 0.2165,
+        "super7": 0.0967,
+        "semi_final": 0.0351,
+        "final": 0.0124,
+        "champion": 0.0052
       },
       {
         "name": "United States of America",
-        "group_stage": 0.2707,
-        "super7": 0.0988,
-        "semi_final": 0.0303,
-        "final": 0.0091,
-        "champion": 0.0026
+        "group_stage": 0.271,
+        "super7": 0.1001,
+        "semi_final": 0.0307,
+        "final": 0.0096,
+        "champion": 0.0027
       },
       {
         "name": "Netherlands",
-        "group_stage": 0.2099,
-        "super7": 0.0694,
+        "group_stage": 0.2101,
+        "super7": 0.0684,
         "semi_final": 0.0171,
         "final": 0.0056,
-        "champion": 0.0016
+        "champion": 0.0019
       },
       {
         "name": "Nepal",
-        "group_stage": 0.1609,
-        "super7": 0.0506,
-        "semi_final": 0.0136,
-        "final": 0.0041,
-        "champion": 0.0012
+        "group_stage": 0.1734,
+        "super7": 0.0536,
+        "semi_final": 0.0146,
+        "final": 0.0046,
+        "champion": 0.0014
       },
       {
         "name": "Ireland",
-        "group_stage": 0.1814,
-        "super7": 0.0548,
-        "semi_final": 0.0143,
-        "final": 0.0039,
-        "champion": 0.0008
+        "group_stage": 0.1844,
+        "super7": 0.0558,
+        "semi_final": 0.0149,
+        "final": 0.0043,
+        "champion": 0.001
       },
       {
         "name": "Canada",
-        "group_stage": 0.0441,
-        "super7": 0.0077,
-        "semi_final": 0.0012,
-        "final": 0.0004,
-        "champion": 0.0001
+        "group_stage": 0.0564,
+        "super7": 0.0101,
+        "semi_final": 0.0017,
+        "final": 0.0008,
+        "champion": 0.0002
       },
       {
         "name": "Oman",
-        "group_stage": 0.0343,
-        "super7": 0.0061,
-        "semi_final": 0.0009,
-        "final": 0.0,
-        "champion": 0.0
+        "group_stage": 0.0346,
+        "super7": 0.0065,
+        "semi_final": 0.0011,
+        "final": 0.0002,
+        "champion": 0.0001
       },
       {
         "name": "United Arab Emirates",
-        "group_stage": 0.049,
-        "super7": 0.0087,
-        "semi_final": 0.0012,
+        "group_stage": 0.0493,
+        "super7": 0.0089,
+        "semi_final": 0.0014,
         "final": 0.0002,
         "champion": 0.0
       }
