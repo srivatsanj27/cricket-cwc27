@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T13:41:50.862297+00:00",
-  "ratings_through": "2026-12-12",
-  "matches_rated": 995,
+  "generated_at": "2026-12-14T14:39:58.776678+00:00",
+  "ratings_through": "2026-12-14",
+  "matches_rated": 1000,
   "elo": {
     "home_advantage": 80.0,
     "scale": 400.0
@@ -9,8 +9,8 @@
   "teams": [
     {
       "name": "India",
-      "rating": 1678.4,
-      "matches": 37,
+      "rating": 1658.6,
+      "matches": 38,
       "full_member": true
     },
     {
@@ -44,15 +44,15 @@
       "full_member": true
     },
     {
-      "name": "England",
-      "rating": 1537.9,
-      "matches": 42,
+      "name": "Sri Lanka",
+      "rating": 1545.5,
+      "matches": 44,
       "full_member": true
     },
     {
-      "name": "Sri Lanka",
-      "rating": 1525.7,
-      "matches": 43,
+      "name": "England",
+      "rating": 1537.9,
+      "matches": 42,
       "full_member": true
     },
     {
@@ -87,8 +87,14 @@
     },
     {
       "name": "Nepal",
-      "rating": 1331.8,
-      "matches": 44,
+      "rating": 1338.3,
+      "matches": 45,
+      "full_member": false
+    },
+    {
+      "name": "Namibia",
+      "rating": 1335.1,
+      "matches": 48,
       "full_member": false
     },
     {
@@ -104,44 +110,38 @@
       "full_member": true
     },
     {
-      "name": "Namibia",
-      "rating": 1325.2,
-      "matches": 47,
-      "full_member": false
-    },
-    {
-      "name": "Italy",
-      "rating": 1313.3,
-      "matches": 3,
-      "full_member": false
-    },
-    {
       "name": "Uganda",
-      "rating": 1291.1,
-      "matches": 3,
-      "full_member": false
-    },
-    {
-      "name": "Kuwait",
-      "rating": 1284.0,
-      "matches": 3,
-      "full_member": false
-    },
-    {
-      "name": "Jersey",
-      "rating": 1253.6,
+      "rating": 1303.3,
       "matches": 4,
       "full_member": false
     },
     {
-      "name": "Canada",
-      "rating": 1228.1,
-      "matches": 39,
+      "name": "Italy",
+      "rating": 1297.3,
+      "matches": 4,
+      "full_member": false
+    },
+    {
+      "name": "Kuwait",
+      "rating": 1271.8,
+      "matches": 4,
+      "full_member": false
+    },
+    {
+      "name": "Jersey",
+      "rating": 1243.6,
+      "matches": 5,
       "full_member": false
     },
     {
       "name": "United Arab Emirates",
-      "rating": 1213.2,
+      "rating": 1229.2,
+      "matches": 41,
+      "full_member": false
+    },
+    {
+      "name": "Canada",
+      "rating": 1221.6,
       "matches": 40,
       "full_member": false
     },
