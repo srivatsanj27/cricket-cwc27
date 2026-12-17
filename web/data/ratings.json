@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T11:50:49.359577+00:00",
-  "ratings_through": "2026-12-15",
-  "matches_rated": 1002,
+  "generated_at": "2026-12-17T06:18:56.736899+00:00",
+  "ratings_through": "2026-12-16",
+  "matches_rated": 1003,
   "elo": {
     "home_advantage": 80.0,
     "scale": 400.0
@@ -9,8 +9,8 @@
   "teams": [
     {
       "name": "India",
-      "rating": 1658.6,
-      "matches": 38,
+      "rating": 1664.7,
+      "matches": 39,
       "full_member": true
     },
     {
@@ -45,8 +45,8 @@
     },
     {
       "name": "Sri Lanka",
-      "rating": 1545.5,
-      "matches": 44,
+      "rating": 1539.3,
+      "matches": 45,
       "full_member": true
     },
     {
