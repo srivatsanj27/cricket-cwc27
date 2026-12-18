@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T06:18:56.736899+00:00",
-  "ratings_through": "2026-12-16",
-  "matches_rated": 1003,
+  "generated_at": "2026-12-18T05:43:05.532625+00:00",
+  "ratings_through": "2026-12-17",
+  "matches_rated": 1005,
   "elo": {
     "home_advantage": 80.0,
     "scale": 400.0
@@ -111,8 +111,14 @@
     },
     {
       "name": "Italy",
-      "rating": 1310.0,
-      "matches": 5,
+      "rating": 1296.5,
+      "matches": 6,
+      "full_member": false
+    },
+    {
+      "name": "Kuwait",
+      "rating": 1296.2,
+      "matches": 6,
       "full_member": false
     },
     {
@@ -122,27 +128,21 @@
       "full_member": false
     },
     {
-      "name": "Kuwait",
-      "rating": 1282.8,
-      "matches": 5,
-      "full_member": false
-    },
-    {
       "name": "Jersey",
-      "rating": 1243.6,
-      "matches": 5,
-      "full_member": false
-    },
-    {
-      "name": "Canada",
-      "rating": 1221.6,
-      "matches": 40,
+      "rating": 1255.3,
+      "matches": 6,
       "full_member": false
     },
     {
       "name": "United Arab Emirates",
       "rating": 1218.2,
       "matches": 42,
+      "full_member": false
+    },
+    {
+      "name": "Canada",
+      "rating": 1209.9,
+      "matches": 41,
       "full_member": false
     },
     {
