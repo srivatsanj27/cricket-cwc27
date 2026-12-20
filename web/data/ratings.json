@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T05:43:05.532625+00:00",
-  "ratings_through": "2026-12-17",
-  "matches_rated": 1005,
+  "generated_at": "2026-12-20T05:27:18.429203+00:00",
+  "ratings_through": "2026-12-19",
+  "matches_rated": 1008,
   "elo": {
     "home_advantage": 80.0,
     "scale": 400.0
@@ -9,8 +9,8 @@
   "teams": [
     {
       "name": "India",
-      "rating": 1664.7,
-      "matches": 39,
+      "rating": 1670.6,
+      "matches": 40,
       "full_member": true
     },
     {
@@ -44,15 +44,15 @@
       "full_member": true
     },
     {
-      "name": "Sri Lanka",
-      "rating": 1539.3,
-      "matches": 45,
-      "full_member": true
-    },
-    {
       "name": "England",
       "rating": 1537.9,
       "matches": 42,
+      "full_member": true
+    },
+    {
+      "name": "Sri Lanka",
+      "rating": 1533.4,
+      "matches": 46,
       "full_member": true
     },
     {
@@ -87,14 +87,8 @@
     },
     {
       "name": "Nepal",
-      "rating": 1338.3,
-      "matches": 45,
-      "full_member": false
-    },
-    {
-      "name": "Namibia",
-      "rating": 1335.1,
-      "matches": 48,
+      "rating": 1347.8,
+      "matches": 46,
       "full_member": false
     },
     {
@@ -110,6 +104,12 @@
       "full_member": true
     },
     {
+      "name": "Namibia",
+      "rating": 1325.6,
+      "matches": 49,
+      "full_member": false
+    },
+    {
       "name": "Italy",
       "rating": 1296.5,
       "matches": 6,
@@ -123,8 +123,8 @@
     },
     {
       "name": "Uganda",
-      "rating": 1290.6,
-      "matches": 5,
+      "rating": 1275.5,
+      "matches": 6,
       "full_member": false
     },
     {
@@ -135,8 +135,8 @@
     },
     {
       "name": "United Arab Emirates",
-      "rating": 1218.2,
-      "matches": 42,
+      "rating": 1233.3,
+      "matches": 43,
       "full_member": false
     },
     {
